@@ -1,0 +1,27 @@
+body{
+    font-family: Arial;
+    padding:20px;
+}
+
+.container{
+    max-width:700px;
+    margin:auto;
+}
+
+input{
+    display:block;
+    width:100%;
+    padding:10px;
+    margin-bottom:10px;
+}
+
+button{
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+.student{
+    border:1px solid #ddd;
+    padding:10px;
+    margin-top:10px;
+}
