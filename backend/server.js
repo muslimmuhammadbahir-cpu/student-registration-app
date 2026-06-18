@@ -126,6 +126,14 @@ app.delete(
     }
 );
 
+
+app.get("/", (req, res) => {
+    res.json({
+        success: true,
+        message: "Student Registration API is running"
+    });
+});
+
 app.listen(
     process.env.PORT,
     () => {
